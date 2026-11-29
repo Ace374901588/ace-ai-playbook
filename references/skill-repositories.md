@@ -1,6 +1,6 @@
 # Skill 仓库
 
-按仓库收集值得长期参考的外部 Agent Skills 项目，包括多 Skill 集合，以及在内容或分发方式上值得借鉴的官方与社区仓库。单个 Skill 的收藏见[分散 Skills](./standalone-skills.md)。
+按仓库收集值得长期参考的外部 Agent Skills 项目，包括多 Skill 集合，以及在内容或分发方式上值得借鉴的官方与社区仓库。单个 Skill 的收藏见[分散 Skills](./standalone-skills.md)，应用样板与架构参考见 [Agent 与 AI 应用参考仓库](./agent-repositories.md)。
 
 收录时核对上游 README、Skill 目录与许可文件，写明可复用的做法。上游调整 Skill 或安装方式时，同步更新速查表与详细条目。
 

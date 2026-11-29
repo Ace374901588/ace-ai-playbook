@@ -8,5 +8,6 @@
 
 | 主题 | 用途 |
 | --- | --- |
+| [Agent 与 AI 应用参考仓库](./agent-repositories.md) | 按工程场景查找可部署的应用样板、官方 Cookbook 与架构参考。 |
 | [Skill 仓库](./skill-repositories.md) | 按仓库查阅代表 Skills、适配生态与分发方式。 |
 | [分散 Skills](./standalone-skills.md) | 按生态查找可单独复用的 Skill 及其来源。 |
